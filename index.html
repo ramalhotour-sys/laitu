@@ -255,6 +255,11 @@ footer .lt-legal-dados{font-size:14px;line-height:1.7}
 .lt-switch input:disabled+.lt-trilho{opacity:.55}
 .lt-sr{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important}
 
+@media (min-width:901px){
+  .hero{padding-top:clamp(96px,16vh,150px)}
+  .hero h1{font-size:clamp(40px,min(7.2vw,10.5vh),98px)}
+  .hero .lead{margin:18px 0 26px;font-size:clamp(16px,2.6vh,19px)}
+}
 @media (max-width:900px){
   .cards.four{grid-template-columns:minmax(0,1fr)}
   .btn{font-size:15px;padding:14px 20px}
