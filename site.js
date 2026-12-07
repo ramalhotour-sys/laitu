@@ -37,7 +37,7 @@
   });
 
   /* ---------- Formulário -> mensagem de WhatsApp ---------- */
-  var WA_NUMBER = ''; // PREENCHER com o número real: 55 + DDD + número (ex.: 5521999999999)
+  var WA_NUMBER = '5521974388118';
   var form = document.getElementById('form');
   form.addEventListener('submit', function(e){
     e.preventDefault();
