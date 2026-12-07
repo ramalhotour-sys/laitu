@@ -1,11 +1,12 @@
-/* Mundo visual: petróleo profundo com luz âmbar. Uma única cena 3D (hero), o resto é tipografia e microinteração. */
+/* Manual da Marca Laitu: creme, petróleo, âmbar só destaque, grafite, terracota. */
 :root{
-  --bg:#071E24; --bg2:#0B2B33; --paper:#E6EEED; --ink:#0A2A31;
-  --text:#F2EFE8; --muted:#A9C1C5; --amber:#F5A623; --teal:#2BB3A8;
-  --line:rgba(255,255,255,.13); --surface:rgba(255,255,255,.04);
-  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
-  --sans:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;
-  color-scheme:dark;
+  --creme:#F6EFE4; --petroleo:#0B2A3C; --ambar:#F2A33A; --grafite:#2B3A42; --terracota:#C8643B;
+  --bg:var(--creme); --bg2:var(--petroleo); --paper:var(--creme); --ink:var(--petroleo);
+  --text:var(--grafite); --muted:#46565E; --amber:var(--ambar); --teal:var(--terracota);
+  --line:rgba(11,42,60,.16); --surface:#fff;
+  --serif:"Fraunces",Georgia,serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -279,3 +280,136 @@ footer .lt-legal-dados{font-size:14px;line-height:1.7}
 .w-62{width:62%}
 .w-86{width:86%}
 .w-74{width:74%}
+
+/* ===== Alinhamento ao Manual da Marca Laitu (20/11/2026) =====
+   Creme fundo principal, petróleo títulos/fundos escuros, âmbar só destaque,
+   grafite texto corrido, terracota apoio. Fraunces títulos, Inter texto. */
+:root{
+  --creme:#F6EFE4; --petroleo:#0B2A3C; --ambar:#F2A33A; --grafite:#2B3A42; --terracota:#C8643B;
+  --bg:var(--creme); --bg2:var(--petroleo); --paper:var(--creme); --ink:var(--petroleo);
+  --text:var(--grafite); --muted:#46565E; --amber:var(--ambar); --teal:var(--terracota);
+  --line:rgba(11,42,60,.16); --surface:#fff;
+  --serif:"Fraunces",Georgia,serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+body{background:var(--creme);color:var(--grafite);font-size:17px;line-height:1.65}
+h1,h2,h3{color:var(--petroleo)}
+h1,h2{font-weight:700}
+h3{font-weight:500}
+h2{font-size:clamp(24px,3.5vw,32px);line-height:1.25}
+.eyebrow{font-weight:500;color:var(--petroleo)}
+.btn{background:var(--ambar);color:var(--petroleo);font-weight:500;font-size:15px}
+.btn:hover{box-shadow:0 0 0 6px rgba(242,163,58,.25),0 12px 34px rgba(242,163,58,.35)}
+.n{background:var(--ambar);color:var(--petroleo);font-weight:500}
+
+/* Nav creme com logo oficial */
+.nav{background:rgba(246,239,228,.9);border-color:var(--line)}
+.brand-logo{height:42px;width:auto;display:block}
+.nav ul a{color:var(--grafite)}
+.nav ul a:hover{color:var(--petroleo)}
+
+/* Hero creme, cartão de busca petróleo */
+.hero{background:var(--creme)}
+.hero::after{background:linear-gradient(90deg,rgba(246,239,228,.92) 0%,rgba(246,239,228,.65) 45%,rgba(246,239,228,.1) 100%),linear-gradient(0deg,var(--creme) 0%,transparent 28%)}
+.hero h1{font-size:clamp(32px,5vw,48px);line-height:1.17}
+.hero h1 em{color:var(--petroleo);text-decoration:underline;text-decoration-color:var(--ambar);text-decoration-thickness:5px;text-underline-offset:6px}
+.hero .lead{font-size:17px;color:var(--grafite)}
+.cta-row small{color:var(--grafite)}
+.serp{background:var(--petroleo);color:var(--creme);box-shadow:0 30px 80px rgba(11,42,60,.35)}
+.bar{border-color:rgba(246,239,228,.35)}
+.caret{background:var(--creme)}
+.r.me{background:rgba(242,163,58,.16);border-color:rgba(242,163,58,.55)}
+.tag{color:var(--petroleo);background:var(--ambar)}
+.url,.cap{color:#C7D3D8}
+.bars i{background:rgba(246,239,228,.18)}
+
+/* Faixa petróleo */
+.marq{background:var(--petroleo);color:var(--creme);border-block:0}
+.track span{font-size:clamp(22px,3vw,32px);font-weight:500}
+
+/* Problema em creme */
+.spot{background:#fff;border-color:var(--line)}
+.spot:hover{border-color:rgba(242,163,58,.7)}
+.spot h3{font-size:22px;line-height:1.36}
+.spot p{color:var(--grafite)}
+.turn{background:var(--petroleo);color:var(--creme);font-size:clamp(22px,3vw,28px);font-weight:500}
+.turn em{color:var(--ambar)}
+
+/* Serviços em petróleo, cards creme */
+.paper{background:var(--petroleo);color:var(--creme)}
+.paper h2{color:var(--creme)}
+.paper .eyebrow{color:var(--ambar)}
+.paper .spot{background:var(--creme);border-color:transparent}
+.paper .spot p{color:var(--grafite)}
+.ico{background:var(--petroleo)}
+.lnk{color:var(--petroleo);font-weight:500}
+.also{color:#C7D3D8}
+.chip{color:var(--petroleo);background:#fff;border-color:var(--line);font-weight:500}
+.lg{color:var(--petroleo);font-weight:500}
+
+/* Como funciona em creme */
+.como{background:var(--creme)}
+.step .n{box-shadow:0 0 0 8px var(--creme)}
+.step h3{font-size:22px}
+.step p{color:var(--grafite)}
+
+/* Sobre em creme */
+.about p{color:var(--grafite)}
+.pledge{background:#fff}
+.pledge h3{font-size:22px}
+
+/* FAQ em petróleo */
+#faq{background:var(--petroleo);color:var(--creme)}
+#faq h2{color:var(--creme)}
+#faq .eyebrow{color:var(--ambar)}
+#faq .fi{border-color:rgba(246,239,228,.18)}
+#faq .fi button{color:var(--creme);font-weight:500;font-size:17px}
+#faq .ans p{color:#D8DEDD}
+
+/* CTA final em creme, formulário petróleo, âmbar só no botão */
+.final{background:var(--creme);color:var(--grafite)}
+.final h2{font-size:clamp(24px,3.5vw,32px);line-height:1.25}
+.final .sub{font-size:17px;color:var(--grafite)}
+.form{background:var(--petroleo);color:var(--creme);box-shadow:0 30px 70px rgba(11,42,60,.3)}
+.form label{font-weight:500}
+.form input{border-color:rgba(246,239,228,.35);background:rgba(246,239,228,.06);color:var(--creme)}
+.form input::placeholder{color:#B9C6CB}
+.note,.lt-aviso{color:#C7D3D8}
+.lt-aviso .lt-link{color:var(--creme)}
+.done{border-color:rgba(242,163,58,.55);background:rgba(242,163,58,.12)}
+
+/* Rodapé petróleo com logo oficial fundo escuro */
+footer{background:var(--petroleo);color:#C7D3D8}
+.footer-logo{height:44px;width:auto;display:block;margin-bottom:10px}
+.lt-legal-nav{border-color:rgba(246,239,228,.18)}
+.lt-legal-nav .lt-link{color:var(--creme)}
+.lt-legal-nav small{color:#C7D3D8}
+.wa{background:var(--ambar);color:var(--petroleo);font-weight:500}
+
+/* LGPD na paleta */
+.lt-banner{background:var(--petroleo);color:var(--creme);border-color:rgba(242,163,58,.55)}
+.lt-banner h2{color:var(--creme);font-size:24px}
+.lt-banner p{color:#D8DEDD}
+.lt-banner p .lt-link{color:var(--creme)}
+.btn.lt-contorno{color:var(--creme);border-color:rgba(246,239,228,.45)}
+.lt-dialog{background:var(--creme);color:var(--grafite)}
+.lt-dialog-topo{background:var(--petroleo);color:var(--creme)}
+.lt-dialog-topo h2{color:var(--creme);font-size:24px}
+.lt-dialog-corpo h3{font-size:22px;color:var(--petroleo)}
+.lt-dialog-corpo th{background:var(--petroleo);color:var(--creme)}
+.lt-categoria p{color:var(--grafite)}
+.lt-switch input:checked+.lt-trilho{background:var(--petroleo)}
+.btn.lt-escuro{background:var(--petroleo);color:var(--creme)}
+.btn.lt-escuro:hover{background:#12394E}
+.btn.lt-claro{color:var(--petroleo);border-color:var(--petroleo)}
+.btn.lt-claro:hover{background:var(--creme)}
+
+@media (min-width:901px){
+  .hero h1{font-size:clamp(32px,5vw,48px)}
+  .hero .lead{font-size:17px}
+}
+@media (max-width:900px){
+  body{font-size:16px;line-height:1.625}
+  .brand-logo{height:36px}
+}

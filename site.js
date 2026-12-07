@@ -110,7 +110,7 @@
     for (var i=0; i<cols; i++) for (var j=0; j<rows; j++, k+=3){
       var t = i/cols;
       pos[k] = (t-.5)*42; pos[k+1] = 0; pos[k+2] = (j/rows-.5)*26;
-      col[k] = .17 + (.96-.17)*t; col[k+1] = .70 + (.65-.70)*t; col[k+2] = .66 + (.14-.66)*t;
+      col[k] = .04 + (.95-.04)*t; col[k+1] = .16 + (.64-.16)*t; col[k+2] = .24 + (.23-.24)*t;
     }
     var geo = new THREE.BufferGeometry();
     geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
