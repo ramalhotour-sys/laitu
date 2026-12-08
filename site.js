@@ -57,10 +57,10 @@
       'WhatsApp: ' + f.zap.value.trim();
     var url = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg);
     var a = document.getElementById('wa-link'); a.href = url;
-    var done = document.getElementById('done'); done.classList.add('show');
+    var done = document.getElementById('done');
     note.textContent = '';
     var opened = window.open(url, '_blank');
-    if (!opened) done.scrollIntoView({behavior:'smooth', block:'center'});
+    if (!opened) { done.classList.add('show'); done.scrollIntoView({behavior:'smooth', block:'center'}); }
   });
 
   /* ---------- GSAP: entrada, scroll, magnético ---------- */
