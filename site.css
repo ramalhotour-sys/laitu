@@ -412,4 +412,7 @@ footer{background:var(--petroleo);color:#C7D3D8}
 @media (max-width:900px){
   body{font-size:16px;line-height:1.625}
   .brand-logo{height:36px}
+  /* A frase em âmbar quebra de linha dentro da caixa, sem estourar a tela */
+  .turn em{white-space:normal;font-size:inherit}
 }
+html,body{overflow-x:clip}
