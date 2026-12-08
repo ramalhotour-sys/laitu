@@ -313,7 +313,7 @@ h2{font-size:clamp(24px,3.5vw,32px);line-height:1.25}
 .hero{background:var(--creme)}
 .hero::after{background:linear-gradient(90deg,rgba(246,239,228,.92) 0%,rgba(246,239,228,.65) 45%,rgba(246,239,228,.1) 100%),linear-gradient(0deg,var(--creme) 0%,transparent 28%)}
 .hero h1{font-size:clamp(32px,5vw,48px);line-height:1.17}
-.hero h1 em{color:var(--petroleo);text-decoration:underline;text-decoration-color:var(--ambar);text-decoration-thickness:5px;text-underline-offset:6px}
+.hero h1 em{color:var(--petroleo)}
 .hero .lead{font-size:17px;color:var(--grafite)}
 .cta-row small{color:var(--grafite)}
 .serp{background:var(--petroleo);color:var(--creme);box-shadow:0 30px 80px rgba(11,42,60,.35)}
