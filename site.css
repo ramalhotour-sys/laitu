@@ -45,7 +45,7 @@ h2{font-size:clamp(36px,5vw,64px);line-height:1.06}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
 .hero h1{font-size:clamp(46px,7.2vw,98px);line-height:1;letter-spacing:-.01em}
 .hero h1 em{color:var(--amber)}
-.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;padding-right:.14em;margin-right:-.14em}
 .wi{display:inline-block}
 .hero .lead{margin:28px 0 36px;font-size:19px;color:var(--muted);max-width:540px}
 .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 24px}
