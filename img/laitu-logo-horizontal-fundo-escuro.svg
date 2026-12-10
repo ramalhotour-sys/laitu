@@ -4,5 +4,5 @@
   <polygon points="38,5 24,18 52,18" fill="#F2A33A" stroke="#F2A33A" stroke-width="6" stroke-linejoin="round"/>
   <rect x="31" y="16" width="14" height="22" rx="4" fill="#F2A33A"/>
   <text x="72" y="44" font-family="Fraunces, Georgia, serif" font-weight="700" font-size="44" fill="#F6EFE4">Laitu</text>
-  <text x="74" y="62" font-family="Inter, Arial, sans-serif" font-size="11" fill="#9fb3bd">marketing e mídias</text>
+  <text x="74" y="62" font-family="Inter, Arial, sans-serif" font-size="11" fill="#F6EFE4">marketing e mídias</text>
 </svg>

@@ -416,3 +416,23 @@ footer{background:var(--petroleo);color:#C7D3D8}
   .turn em{white-space:nowrap;font-size:clamp(13px,4.15vw,22px)}
 }
 html,body{overflow-x:clip}
+
+/* Prévia dentista primeiro */
+.steps.five{grid-template-columns:repeat(5,minmax(0,1fr))}
+.cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.lead2{margin-top:20px;font-size:18px;color:var(--grafite);max-width:520px}
+.mt-24{margin-top:24px}
+.tick{flex-shrink:0;width:24px;height:24px;border-radius:50%;background:var(--ambar);color:var(--petroleo);display:grid;place-items:center;font-size:14px;font-weight:700}
+.pledge .small{font-size:15px;color:var(--grafite)}
+.form select{font:inherit;font-size:17px;padding:14px 16px;border-radius:12px;border:1px solid rgba(246,239,228,.35);background:rgba(246,239,228,.06);color:var(--creme);width:100%}
+.form select option{color:var(--grafite)}
+.form select:focus{outline:3px solid var(--ambar);outline-offset:1px;border-color:var(--ambar)}
+.form [aria-invalid="true"]{border-color:var(--terracota)}
+.outros{padding:56px 0;background:var(--creme)}
+.outros p{max-width:760px;color:var(--grafite);font-size:17px}
+.turn p{margin:0}
+@media (max-width:900px){
+  .steps.five,.cards.two,.grid2{grid-template-columns:minmax(0,1fr)}
+  .grid2{gap:32px}
+}

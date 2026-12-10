@@ -42,19 +42,26 @@
   form.addEventListener('submit', function(e){
     e.preventDefault();
     var f = form.elements, ok = true;
-    ['nome','negocio','local','zap'].forEach(function(k){
+    ['clinica','bairro','procedimento','responde','papel','outroSocio'].forEach(function(k){
       var el = f[k]; var bad = !el.value.trim();
       el.setAttribute('aria-invalid', bad ? 'true' : 'false');
       if (bad) ok = false;
     });
     var note = document.getElementById('note');
-    if (!ok){ note.textContent = 'Preencha os quatro campos para eu preparar seu diagnóstico.'; return; }
+    if (!ok){ note.textContent = 'Preencha todos os campos para eu preparar seu diagnóstico.'; return; }
+    if (f.papel.value.trim() === 'Não sou dono nem sócio'){
+      f.papel.setAttribute('aria-invalid', 'true');
+      note.textContent = 'O diagnóstico é feito com o dono ou sócio da clínica. Peça para ele preencher, por favor.';
+      return;
+    }
     if (!WA_NUMBER){ note.textContent = 'O WhatsApp da Laitu ainda não foi configurado neste site.'; return; }
-    var msg = 'Olá! Quero meu diagnóstico gratuito.\n' +
-      'Nome: ' + f.nome.value.trim() + '\n' +
-      'Negócio: ' + f.negocio.value.trim() + '\n' +
-      'Cidade e bairro: ' + f.local.value.trim() + '\n' +
-      'WhatsApp: ' + f.zap.value.trim();
+    var msg = 'Olá! Quero o diagnóstico de marketing gratuito da minha clínica.\n' +
+      'Clínica: ' + f.clinica.value.trim() + '\n' +
+      'Bairro: ' + f.bairro.value.trim() + '\n' +
+      'Procedimento que mais quero vender: ' + f.procedimento.value.trim() + '\n' +
+      'Quem responde o WhatsApp: ' + f.responde.value.trim() + '\n' +
+      'Dono ou sócio: ' + f.papel.value.trim() + '\n' +
+      'Outro sócio que decide junto: ' + f.outroSocio.value.trim();
     var url = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg);
     var a = document.getElementById('wa-link'); a.href = url;
     var done = document.getElementById('done');
